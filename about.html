@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Haven | About</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body data-page="about">
+    <header>
+      <div class="container header-row">
+        <div class="brand">
+          <img src="./assets/Client3_Notebook.png" alt="Book Haven logo" />
+          <div class="title">
+            Book Haven<br /><span class="muted">Bookstore</span>
+          </div>
+        </div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="custom.html">Custom</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>About Us</h1>
+
+      <div class="grid-2">
+        <section class="card">
+          <h2>About Book Haven</h2>
+          <p class="muted">
+            Book Haven is a local bookstore with books and gift items. We
+            support readers and community events.
+          </p>
+          <img
+            class="hero-img"
+            style="height: 180px"
+            src="./assets/Client3_Book2.png"
+            alt="Book cover"
+          />
+        </section>
+
+        <section class="card">
+          <h2>Business Hours</h2>
+          <table style="width: 100%; border-collapse: collapse">
+            <tr>
+              <td>Mon–Fri</td>
+              <td style="text-align: right">10:00 AM – 8:00 PM</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td style="text-align: right">11:00 AM – 7:00 PM</td>
+            </tr>
+            <tr>
+              <td>Sunday</td>
+              <td style="text-align: right">12:00 PM – 6:00 PM</td>
+            </tr>
+          </table>
+          <img
+            class="hero-img"
+            style="height: 180px; margin-top: 12px"
+            src="./assets/Client3_Stickers.png"
+            alt="Stickers"
+          />
+        </section>
+      </div>
+
+      <section class="card section">
+        <h2>Contact Us</h2>
+        <p class="muted">Send feedback or request a custom order.</p>
+
+        <form id="contactForm" class="form-grid">
+          <div>
+            <label for="name">Name</label>
+            <input
+              id="name"
+              class="input"
+              type="text"
+              placeholder="Your name"
+            />
+
+            <div style="height: 10px"></div>
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              class="input"
+              type="email"
+              placeholder="name@email.com"
+            />
+
+            <div style="height: 10px"></div>
+
+            <label for="type">Type</label>
+            <select id="type" class="input">
+              <option>Feedback</option>
+              <option>Custom Order</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              class="input"
+              placeholder="Write your message..."
+            ></textarea>
+
+            <div
+              style="
+                display: flex;
+                gap: 10px;
+                margin-top: 10px;
+                flex-wrap: wrap;
+              "
+            >
+              <button class="btn" type="submit">Submit</button>
+              <button id="clearFormBtn" class="btn secondary" type="button">
+                Clear Form
+              </button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-row">
+        <form
+          id="subscribeForm"
+          class="footer-row"
+          style="padding: 0; gap: 10px; flex-wrap: wrap"
+        >
+          <strong>Subscribe:</strong>
+          <input
+            id="subscribeEmail"
+            class="input"
+            type="email"
+            placeholder="Email address"
+          />
+          <button class="btn small" type="submit">Sign up</button>
+        </form>
+
+        <span class="spacer"></span>
+
+        <div class="pill">
+          <a href="index.html">Home</a> | <a href="gallery.html">Gallery</a> |
+          <a href="about.html">About</a> | <a href="custom.html">Custom</a>
+        </div>
+
+        <div class="social">
+          <span class="muted">social</span>
+          <span class="dot"></span><span class="dot"></span
+          ><span class="dot"></span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
